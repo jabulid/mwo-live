@@ -1,0 +1,8 @@
+{
+  "refresh_ms": 1000,
+  "port": 17645,
+  "state_dir": ".mwo",
+  "root_dir": "",
+  "hide_paths": false,
+  "projects": []
+}
