@@ -29,7 +29,7 @@
 
 授权范围、期限、地域、部署规模、费用与支持方式由双方另行书面约定；未经书面商业授权，不得声称已获得商业许可。
 
-**申请方式**：发送邮件至 **benjamin96@sina**，并说明以下信息：
+**申请方式**：发送邮件至 **benjamin96@sina.com**，并说明以下信息：
 
 1. 使用场景与组织名称；
 2. 预计部署规模（团队人数 / 实例数 / 用户量）；
@@ -53,4 +53,4 @@ This software is available under a **dual license**:
 1. **AGPL-3.0-only** (see [LICENSE](LICENSE)): free to use, modify and redistribute, including for commercial purposes, provided that derivative works are licensed under AGPL-3.0 and users interacting with a modified version over a network are offered the corresponding source code (Section 13).
 2. **Commercial license**: for closed-source integration, proprietary deployment, commercial redistribution, or whenever the AGPL obligations cannot be met. Terms and fees are agreed separately in writing.
 
-To apply for a commercial license, email **benjamin96@sina** with your use case, organization, deployment scale and support requirements. Voluntary tips or donations do not constitute a commercial license.
+To apply for a commercial license, email **benjamin96@sina.com** with your use case, organization, deployment scale and support requirements. Voluntary tips or donations do not constitute a commercial license.
