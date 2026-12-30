@@ -1,6 +1,6 @@
 # mwo-live
 
-> [multi-window-orchestrator](../multi-window-orchestrator/) 的配套实时监控台：
+> [**multi-window-orchestrator**](https://github.com/jabulid/multi-window-orchestrator) 的配套实时监控台：
 > 把多个 AI 对话窗口的**在线状态、派工、ACK、信号、事件流与待命锁**呈现在一个本地只读页面里。
 > 纯 Python 标准库实现，无数据库、无第三方依赖、无 CDN，仅绑定 `127.0.0.1`。
 
@@ -51,6 +51,8 @@ mwo-live/                     ← 本监控台（127.0.0.1:<port>）
 ```
 
 两者完全独立发布；监控台只依赖状态目录的文件协议，不 import 主包代码。只要 `MWO_STATE` 指向同一个目录，就能即插即用。
+
+**仓库互链**：调度内核 [multi-window-orchestrator](https://github.com/jabulid/multi-window-orchestrator)（[设计原理](https://github.com/jabulid/multi-window-orchestrator/blob/main/docs/DESIGN.md)｜[使用方法](https://github.com/jabulid/multi-window-orchestrator/blob/main/docs/USAGE.md)｜[配置指导](https://github.com/jabulid/multi-window-orchestrator/blob/main/docs/CONFIGURATION.md)）⇄ 本监控台 [mwo-live](https://github.com/jabulid/mwo-live)。
 
 ## 快速开始
 
